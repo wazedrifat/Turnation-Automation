@@ -1,8 +1,4 @@
 date,weekday,time,arena,price
-2026-12-17,Thu,7:00 PM,Turfnation B (6-a side),5000
-2026-12-17,Thu,8:30 PM,Turfnation A (5-a side),4500
-2026-12-19,Sat,8:30 PM,Turfnation A (5-a side),4500
-2026-12-20,Sun,7:00 PM,Turfnation B (6-a side),5000
 2026-12-25,Fri,8:30 PM,Turfnation A (5-a side),4500
 2026-12-26,Sat,8:30 PM,Turfnation A (5-a side),4500
 2026-12-27,Sun,7:00 PM,Turfnation B (6-a side),5000
@@ -23,7 +19,6 @@ date,weekday,time,arena,price
 2027-01-25,Mon,7:00 PM,Turfnation A (5-a side),4500
 2027-01-26,Tue,7:00 PM,Turfnation A (5-a side),4500
 2027-01-27,Wed,7:00 PM,Turfnation A (5-a side),4500
-2027-01-28,Thu,7:00 PM,Turfnation B (6-a side),5000
 2027-01-29,Fri,7:00 PM,Turfnation A (5-a side),4500
 2027-01-30,Sat,8:30 PM,Turfnation A (5-a side),4500
 2027-01-31,Sun,8:30 PM,Turfnation A (5-a side),4500
@@ -255,3 +250,7 @@ date,weekday,time,arena,price
 2027-04-07,Wed,7:00 PM,Turfnation B (6-a side),5000
 2027-04-07,Wed,8:30 PM,Turfnation A (5-a side),4500
 2027-04-07,Wed,8:30 PM,Turfnation B (6-a side),5000
+2027-04-08,Thu,7:00 PM,Turfnation A (5-a side),4500
+2027-04-08,Thu,7:00 PM,Turfnation B (6-a side),5000
+2027-04-08,Thu,8:30 PM,Turfnation A (5-a side),4500
+2027-04-08,Thu,8:30 PM,Turfnation B (6-a side),5000
